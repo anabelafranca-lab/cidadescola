@@ -1,0 +1,285 @@
+/* ============================================
+   GLOBAL.CSS — Compartilhado em todas as páginas
+   Header azul escuro, footer, variáveis, reset
+   ============================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@400;500;600&display=swap');
+
+/* ── Variáveis ── */
+:root {
+  --azul:          #1A3A6B;
+  --azul-medio:    #1E4D8C;
+  --azul-claro:    #2E6DB4;
+  --azul-palido:   #EAF1FB;
+  --laranja:       #E87722;
+  --laranja-claro: #FFF0E0;
+  --laranja-hover: #C9651A;
+  --branco:        #FFFFFF;
+  --cinza-fundo:   #F7F8FA;
+  --cinza-borda:   #E4E8EF;
+  --texto:         #111827;
+  --texto-muted:   #5A6478;
+  --radius:        10px;
+  --radius-lg:     16px;
+  --sombra:        0 2px 16px rgba(26, 58, 107, 0.08);
+}
+
+/* ── Reset ── */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background-color: var(--branco);
+  color: var(--texto);
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* ── Utilitários ── */
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.secao-label {
+  display: block;
+  font-size: 0.73rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--laranja);
+  margin-bottom: 0.5rem;
+}
+
+.secao-titulo {
+  font-family: 'Fraunces', serif;
+  font-size: clamp(1.5rem, 3.5vw, 2.25rem);
+  line-height: 1.2;
+  color: var(--azul);
+  margin-bottom: 1rem;
+  letter-spacing: -0.02em;
+}
+
+.btn-primario {
+  display: inline-block;
+  background: var(--laranja);
+  color: var(--branco);
+  font-weight: 600;
+  padding: 0.72rem 1.6rem;
+  border-radius: 100px;
+  text-decoration: none;
+  font-size: 0.92rem;
+  transition: opacity 0.2s, transform 0.2s;
+}
+
+.btn-primario:hover {
+  opacity: 0.90;
+  transform: translateY(-2px);
+}
+
+/* ============================================
+   HEADER — Azul escuro em todas as páginas
+   ============================================ */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: var(--azul);
+  box-shadow: 0 2px 12px rgba(26, 58, 107, 0.25);
+  padding: 0 2rem;
+}
+
+.nav-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 68px;
+}
+
+.logo-link {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  text-decoration: none;
+}
+
+.logo-link img {
+  width: 44px;
+  height: 44px;
+  object-fit: contain;
+  border-radius: 8px;
+  background: rgba(255,255,255,0.12);
+  padding: 3px;
+}
+
+.logo-nome {
+  font-family: 'Fraunces', serif;
+  font-size: 1.25rem;
+  color: var(--branco);
+  letter-spacing: -0.01em;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 0.15rem;
+}
+
+nav ul li a {
+  display: block;
+  padding: 0.4rem 0.9rem;
+  color: rgba(255,255,255,0.78);
+  text-decoration: none;
+  font-size: 0.92rem;
+  font-weight: 500;
+  border-radius: 8px;
+  transition: color 0.18s, background 0.18s;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+  background: var(--laranja);
+  color: var(--branco);
+}
+
+/* Hambúrguer */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+  background: none;
+  border: none;
+  padding: 6px;
+  border-radius: 6px;
+}
+
+.hamburger span {
+  display: block;
+  width: 24px;
+  height: 2px;
+  background: var(--branco);
+  border-radius: 2px;
+  transition: transform 0.3s, opacity 0.3s;
+}
+
+.hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+.hamburger.open span:nth-child(2) { opacity: 0; }
+.hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+/* ============================================
+   FOOTER
+   ============================================ */
+footer {
+  background: var(--azul);
+  color: rgba(255,255,255,0.78);
+  padding: 3rem 2rem 1.5rem;
+  border-top: 3px solid var(--laranja);
+}
+
+.footer-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 2rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid rgba(255,255,255,0.10);
+  margin-bottom: 1.5rem;
+}
+
+.footer-nome {
+  font-family: 'Fraunces', serif;
+  font-size: 1.15rem;
+  color: var(--branco);
+  margin-bottom: 0.75rem;
+}
+
+.footer-col h4 {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.10em;
+  text-transform: uppercase;
+  color: var(--laranja);
+  margin-bottom: 0.75rem;
+}
+
+.footer-col ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.footer-col ul li a {
+  color: rgba(255,255,255,0.65);
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: color 0.18s;
+}
+
+.footer-col ul li a:hover { color: var(--laranja); }
+
+address {
+  font-style: normal;
+  font-size: 0.9rem;
+  line-height: 1.9;
+  color: rgba(255,255,255,0.65);
+}
+
+.footer-copy {
+  max-width: 1100px;
+  margin: 0 auto;
+  font-size: 0.80rem;
+  color: rgba(255,255,255,0.35);
+  text-align: center;
+}
+
+/* ============================================
+   RESPONSIVIDADE GLOBAL
+   ============================================ */
+@media (max-width: 767px) {
+  .hamburger { display: flex; }
+
+  nav {
+    position: absolute;
+    top: 68px;
+    left: 0; right: 0;
+    background: var(--azul);
+    border-bottom: 1px solid rgba(255,255,255,0.10);
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.32s ease;
+  }
+
+  nav.aberto { max-height: 300px; }
+
+  nav ul {
+    flex-direction: column;
+    gap: 0;
+    padding: 0.5rem 1rem 1rem;
+  }
+
+  nav ul li a {
+    padding: 0.7rem 1rem;
+    font-size: 1rem;
+    color: rgba(255,255,255,0.85);
+  }
+
+  footer { padding: 2.5rem 1.25rem 1.25rem; }
+  .footer-inner { grid-template-columns: 1fr; gap: 1.5rem; }
+}

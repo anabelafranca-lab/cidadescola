@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contato — Escola Cidade</title>
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/contato.css">
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header>
+    <div class="nav-inner">
+
+      <a href="index.html" class="logo-link">
+        <img src="IMAGEM/LOGO.webp" alt="Logo Escola Cidade">
+        <span class="logo-nome">Escola Cidade</span>
+      </a>
+
+      <button class="hamburger" id="hamburger" aria-label="Abrir menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav id="nav-menu">
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="sobre.html">Sobre Nós</a></li>
+          <li><a href="cursos.html">Cursos</a></li>
+          <li><a href="contato.html" class="active">Contato</a></li>
+        </ul>
+      </nav>
+
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="hero-inner">
+      <span class="hero-badge">Fale conosco</span>
+      <h1>Venha conhecer a <em>Escola Cidade!</em></h1>
+      <p>Cada espaço foi planejado para proporcionar uma experiência acolhedora, segura e inspiradora. Agende sua visita!</p>
+    </div>
+  </section>
+
+  <!-- ===== APRESENTAÇÃO + FOTO ===== -->
+  <section class="apresentacao-section">
+    <div class="container apresentacao-inner">
+
+      <div class="apresentacao-texto">
+        <span class="secao-label">Nossa escola</span>
+        <h2 class="secao-titulo">Um lugar feito para encantar</h2>
+        <p>Na Escola Cidade, cada espaço foi cuidadosamente planejado para proporcionar uma experiência educativa acolhedora, segura e inspiradora. Nossos ambientes refletem os princípios da educação Montessori, promovendo autonomia, criatividade, inclusão e o desenvolvimento integral das crianças.</p>
+        <p>Convidamos você e sua família para conhecer de perto nossas salas de aprendizagem, espaços de convivência, áreas de desenvolvimento infantil e toda a estrutura preparada para transformar a educação em uma experiência significativa e encantadora.</p>
+      </div>
+
+      <div class="apresentacao-img">
+        <img src="IMAGEM/RECEPCIONISTA.jpeg" alt="Recepção da Escola Cidade">
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== FORMULÁRIO + MAPA ===== -->
+  <section class="contato-section">
+    <div class="container contato-inner">
+
+      <!-- Formulário -->
+      <div class="form-bloco">
+        <span class="secao-label">Formulário</span>
+        <h2 class="secao-titulo">Entre em Contato</h2>
+
+        <form action="#" method="post" class="form-contato">
+
+          <div class="campo">
+            <label for="nome">Nome Completo</label>
+            <input type="text" id="nome" name="nome" placeholder="Seu nome completo" required>
+          </div>
+
+          <div class="campo">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" placeholder="seu@email.com" required>
+          </div>
+
+          <div class="campo">
+            <label for="telefone">Telefone</label>
+            <input type="tel" id="telefone" name="telefone" placeholder="(75) 00000-0000">
+          </div>
+
+          <div class="campo">
+            <label for="assunto">Assunto</label>
+            <select id="assunto" name="assunto" required>
+              <option value="">Selecione um assunto</option>
+              <option>Matrículas</option>
+              <option>Agendamento de Visita</option>
+              <option>Cursos Extracurriculares</option>
+              <option>Dúvidas Gerais</option>
+              <option>Sugestões</option>
+              <option>Outros</option>
+            </select>
+          </div>
+
+          <div class="campo">
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva sua mensagem aqui..." minlength="20" required></textarea>
+          </div>
+
+          <div class="campo campo-check">
+            <input type="checkbox" id="privacidade" name="privacidade" required>
+            <label for="privacidade">Li e concordo com a Política de Privacidade.</label>
+          </div>
+
+          <div class="form-botoes">
+            <button type="submit" class="btn-enviar">Enviar Mensagem</button>
+            <button type="reset" class="btn-limpar">Limpar</button>
+          </div>
+
+        </form>
+      </div>
+
+      <!-- Informações de contato + mapa -->
+      <div class="info-bloco">
+        <span class="secao-label">Localização</span>
+        <h2 class="secao-titulo">Como nos encontrar</h2>
+
+        <div class="info-item">
+          <span class="info-icone">📍</span>
+          <div>
+            <strong>Endereço</strong>
+            <p>Rua São Domingos, 0407 – Capuchinhos<br>Feira de Santana – Bahia</p>
+          </div>
+        </div>
+
+        <div class="info-item">
+          <span class="info-icone">📞</span>
+          <div>
+            <strong>Central de Atendimento</strong>
+            <p>(75) 98126-5997</p>
+          </div>
+        </div>
+
+        <div class="info-item">
+          <span class="info-icone">🕐</span>
+          <div>
+            <strong>Horário de Atendimento</strong>
+            <p>Segunda a Sexta: 7h às 18h<br>Sábado: 8h às 12h</p>
+          </div>
+        </div>
+
+        <div class="mapa-img">
+          <img src="IMAGEM/MAPA.jpeg" alt="Mapa de localização da Escola Cidade">
+        </div>
+
+        <p class="frase-final">Escola Cidade – Um lugar onde aprender é descobrir, crescer e construir o futuro todos os dias. Estamos esperando por você!</p>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="footer-inner">
+
+      <div class="footer-col">
+        <p class="footer-nome">Escola Cidade</p>
+        <address>
+          Rua São Domingos, 0407<br>
+          Capuchinhos, Feira de Santana – BA<br>
+          (75) 98126-5997
+        </address>
+      </div>
+
+      <div class="footer-col">
+        <h4>Navegação</h4>
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="sobre.html">Sobre Nós</a></li>
+          <li><a href="cursos.html">Cursos</a></li>
+          <li><a href="contato.html">Contato</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Redes Sociais</h4>
+        <ul>
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">Facebook</a></li>
+          <li><a href="#">WhatsApp</a></li>
+        </ul>
+      </div>
+
+    </div>
+    <p class="footer-copy">&copy; 2026 Escola Cidade. Todos os direitos reservados.</p>
+  </footer>
+
+  <script>
+    const btn = document.getElementById('hamburger');
+    const nav = document.getElementById('nav-menu');
+    btn.addEventListener('click', () => {
+      btn.classList.toggle('open');
+      nav.classList.toggle('aberto');
+    });
+  </script>
+
+</body>
+</html>
