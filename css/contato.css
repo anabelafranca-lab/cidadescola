@@ -103,6 +103,23 @@
   gap: 4rem;
   align-items: start;
 }
+/* Animação na imagem de apresentação */
+.apresentacao-img { animation: fadeSlideUp 0.6s ease 0.2s both; }
+ 
+/* ── SEÇÃO PRINCIPAL ── */
+.contato-section {
+  background: var(--branco);
+  padding: 4rem 2rem;
+  transition: background-color 0.3s;
+
+}
+ 
+.contato-inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: start;
+}
 
 /* ── FORMULÁRIO ── */
 .form-bloco { }

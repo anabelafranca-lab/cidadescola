@@ -4,25 +4,21 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Escola Cidade — Início</title>
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/index.css">
 </head>
 <body>
 
-  <!-- ===== HEADER ===== -->
+  <!-- HEADER -->
   <header>
     <div class="nav-inner">
-
       <a href="index.html" class="logo-link">
         <img src="IMAGEM/LOGO.webp" alt="Logo Escola Cidade">
         <span class="logo-nome">Escola Cidade</span>
       </a>
-
       <button class="hamburger" id="hamburger" aria-label="Abrir menu">
-        <span></span>
-        <span></span>
-        <span></span>
+        <span></span><span></span><span></span>
       </button>
-
       <nav id="nav-menu">
         <ul>
           <li><a href="index.html" class="active">Início</a></li>
@@ -31,40 +27,34 @@
           <li><a href="contato.html">Contato</a></li>
         </ul>
       </nav>
-
     </div>
   </header>
 
-  <!-- ===== HERO ===== -->
-  <section class="hero">
+  <!-- HERO -->
+  <div class="hero">
     <div class="hero-inner">
-
       <div class="hero-texto">
         <span class="hero-badge">Metodologia Montessori</span>
         <h1>Bem-vindos à nossa <em>Escola Cidade</em>.</h1>
         <p>A educação é um dos pilares fundamentais para a construção de uma sociedade mais justa, humana e preparada para os desafios do futuro.</p>
         <a href="sobre.html" class="btn-primario">Conheça a escola →</a>
       </div>
-
       <div class="hero-imagem">
         <img src="IMAGEM/FACHADA.png" alt="Fachada da Escola Cidade">
       </div>
-
     </div>
-  </section>
+  </div>
 
-  <!-- ===== SOBRE ===== -->
-  <section class="sobre">
+  <!-- SOBRE -->
+  <div class="sobre">
     <div class="container sobre-inner">
-
       <div class="sobre-texto">
         <span class="secao-label">Sobre a instituição</span>
         <h2 class="secao-titulo">Uma escola que respeita o ritmo de cada criança</h2>
         <p>Fundamentada nos princípios da metodologia Montessori, a escola reconhece cada criança como um ser único, capaz de aprender de forma ativa, autônoma e respeitando seu próprio ritmo de desenvolvimento.</p>
         <p>Com atendimento do Berçário ao 5º Ano do Ensino Fundamental – Anos Iniciais, a instituição proporciona uma formação integral que contempla aspectos cognitivos, emocionais, sociais e éticos.</p>
-        <a href="sobre.html" class="btn-primario" style="margin-top:0.5rem">Saiba mais →</a>
+        <a href="sobre.html" class="btn-primario">Saiba mais →</a>
       </div>
-
       <div class="sobre-destaque">
         <div>
           <span class="num">+20</span>
@@ -79,50 +69,42 @@
           <p>metodologia Montessori</p>
         </div>
       </div>
-
     </div>
-  </section>
+  </div>
 
-  <!-- ===== DIFERENCIAIS ===== -->
-  <section class="diferenciais">
+  <!-- DIFERENCIAIS -->
+  <div class="diferenciais">
     <div class="container">
       <span class="secao-label">Por que nos escolher</span>
       <h2 class="secao-titulo">Nossos diferenciais</h2>
-
       <div class="cards-grid">
-
         <div class="card">
           <div class="card-icone">🌱</div>
           <h3>Aprendizagem ativa</h3>
           <p>Cada aluno aprende no seu próprio ritmo, com materiais concretos e espaços preparados para a autonomia.</p>
         </div>
-
         <div class="card">
           <div class="card-icone">🤝</div>
           <h3>Acolhimento</h3>
           <p>Ambiente seguro e afetivo, onde crianças e famílias se sentem parte de uma comunidade escolar.</p>
         </div>
-
         <div class="card">
           <div class="card-icone">📚</div>
           <h3>Formação integral</h3>
           <p>Desenvolvimento cognitivo, emocional, social e ético em todos os anos, do berçário ao 5º ano.</p>
         </div>
-
         <div class="card">
           <div class="card-icone">🎨</div>
           <h3>Inovação pedagógica</h3>
           <p>Projetos interdisciplinares e atividades criativas que tornam o aprender uma experiência prazerosa.</p>
         </div>
-
       </div>
     </div>
-  </section>
+  </div>
 
-  <!-- ===== FOOTER ===== -->
+  <!-- FOOTER -->
   <footer>
     <div class="footer-inner">
-
       <div class="footer-col">
         <p class="footer-nome">Escola Cidade</p>
         <address>
@@ -131,7 +113,6 @@
           (75) 98126-5997
         </address>
       </div>
-
       <div class="footer-col">
         <h4>Navegação</h4>
         <ul>
@@ -141,7 +122,6 @@
           <li><a href="contato.html">Contato</a></li>
         </ul>
       </div>
-
       <div class="footer-col">
         <h4>Redes Sociais</h4>
         <ul>
@@ -150,17 +130,13 @@
           <li><a href="#">WhatsApp</a></li>
         </ul>
       </div>
-
     </div>
-
     <p class="footer-copy">&copy; 2026 Escola Cidade. Todos os direitos reservados.</p>
   </footer>
 
-  <!-- ===== SCRIPT: Menu hambúrguer ===== -->
   <script>
     const btn = document.getElementById('hamburger');
     const nav = document.getElementById('nav-menu');
-
     btn.addEventListener('click', () => {
       btn.classList.toggle('open');
       nav.classList.toggle('aberto');

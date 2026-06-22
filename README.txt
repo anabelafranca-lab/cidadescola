@@ -1,125 +1,134 @@
-# Escola Cidade
+# Escola Cidade — Trabalho 2 (CSS3 e Design Responsivo)
 
-## Sobre o Projeto
-
-A Escola Cidade é um site institucional desenvolvido como atividade da disciplina de Desenvolvimento Web, utilizando exclusivamente HTML5 semântico. O projeto apresenta uma instituição educacional fictícia inspirada nos princípios da metodologia Montessori, destacando sua proposta pedagógica, infraestrutura, cursos extracurriculares e canais de contato.
-
-O principal objetivo do projeto é aplicar conceitos de HTML semântico, acessibilidade e organização estrutural de páginas web sem a utilização de CSS ou frameworks.
-
----
-
-## Objetivos
-
-- Utilizar corretamente as tags semânticas do HTML5;
-- Criar páginas web organizadas e acessíveis;
-- Desenvolver formulários com validações HTML5;
-- Aplicar boas práticas de estruturação de conteúdo;
-- Trabalhar colaborativamente utilizando Git e GitHub.
-
----
-
-## Estrutura do Site
-
-O projeto possui quatro páginas principais:
-
-### Página Inicial (index.html)
-- Apresentação da Escola Cidade;
-- Missão, visão e valores;
-- Destaques dos cursos oferecidos;
-- Informações institucionais.
-
-### Sobre Nós (sobre.html)
-- História da instituição;
-- Equipe pedagógica;
-- Infraestrutura e recursos disponíveis.
-
-### Cursos (cursos.html)
-- Descrição dos cursos extracurriculares;
-- Tabela comparativa dos cursos;
-- Informações sobre as atividades oferecidas.
-
-### Contato (contato.html)
-- Formulário de contato com validação HTML5;
-- Informações de endereço, telefone e e-mail;
-- Mapa de localização.
-
----
-
-## Cursos Oferecidos
-
-- Karatê
-- Balé
-- Informática
-- Xadrez
-- Artes Visuais
-- Tecnologia Educacional (Programação e Robótica)
-
----
-
-## Tecnologias Utilizadas
-
-- HTML5 Semântico
-- Git
-- GitHub
-
----
-
-## Recursos de Acessibilidade
-
-O projeto segue práticas básicas de acessibilidade:
-
-- Uso de tags semânticas;
-- Hierarquia correta de títulos (H1 a H6);
-- Imagens com atributos alt descritivos;
-- Labels associados aos campos do formulário;
-- Navegação por teclado;
-- Estrutura organizada para leitores de tela.
+Site institucional da Escola Cidade estilizado com CSS3, layout responsivo e design visual profissional.
 
 ---
 
 ## Estrutura de Arquivos
 
-```text
-trabalho1/
-├── index.html
-├── sobre.html
-├── cursos.html
-├── contato.html
-├── images/
-│   ├── logo.png
-│   ├── fachada.jpg
-│   ├── ballet.jpg
-│   ├── karate.jpg
-│   ├── xadrez.jpg
-│   ├── informatica.jpg
-│   └── demais imagens
+```
+trabalho2/
+├── index.html          # Página inicial
+├── sobre.html          # Sobre a escola
+├── cursos.html         # Cursos e galeria
+├── contato.html        # Formulário e localização
+├── css/
+│   ├── global.css      # Variáveis, reset, header, footer, animações
+│   ├── index.css       # Estilos exclusivos da página inicial
+│   ├── sobre.css       # Estilos exclusivos da página Sobre
+│   ├── cursos.css      # Estilos exclusivos da página Cursos
+│   └── contato.css     # Estilos exclusivos da página Contato
+├── IMAGEM/             # Imagens do projeto
 └── README.md
 ```
 
 ---
 
+## Design
+
+**Paleta de cores (cores oficiais da escola):**
+| Cor | Hex | Uso |
+|-----|-----|-----|
+| Azul marinho | `#1A3A6B` | Header, footer, títulos, hero |
+| Laranja | `#E87722` | Destaques, botões, badges, hover |
+| Branco | `#FFFFFF` | Fundo geral, textos sobre azul |
+| Cinza claro | `#F7F8FA` | Fundo de seções alternadas |
+
+**Tipografia:**
+- `Fraunces` (serif) — títulos e headings
+- `DM Sans` (sans-serif) — corpo de texto, parágrafos
+
+**Fontes carregadas via Google Fonts.**
+
+---
+
+## Responsividade
+
+| Breakpoint | Largura | Comportamento |
+|------------|---------|---------------|
+| Mobile | até 767px | Coluna única, menu hambúrguer, cards empilhados |
+| Tablet | 768px – 1023px | Layout adaptado, 2 colunas |
+| Desktop | 1024px+ | Layout completo, múltiplas colunas |
+
+---
+
+## Requisitos Atendidos
+
+### Estilização Geral
+- [x] Google Fonts: Fraunces + DM Sans
+- [x] Hierarquia tipográfica com `clamp()` para escalabilidade
+- [x] Paleta de 3 cores principais com contraste WCAG AA
+- [x] Variáveis CSS (`:root`) para consistência
+
+### Layout e Estrutura
+- [x] Header sticky com logo e navegação horizontal
+- [x] Menu hambúrguer funcional em mobile (JavaScript)
+- [x] Hover animado nos links de navegação
+- [x] Layouts de 2 colunas (Flexbox) no hero, sobre e contato
+- [x] Grid de cards para cursos e equipe (CSS Grid)
+- [x] Footer com 3 colunas em desktop
+
+### Responsividade
+- [x] Mobile: coluna única, hambúrguer, fontes escaláveis
+- [x] Tablet: layout intermediário adaptado
+- [x] Desktop: layout completo
+- [x] Tabela responsiva: colapsa em cards no mobile
+- [x] Imagens responsivas (`max-width: 100%`)
+
+### Componentes Especiais
+- [x] Formulário estilizado com foco, validação e hover nos botões
+- [x] Tabela com cabeçalho azul destacado e linhas zebradas
+- [x] Galeria de imagens em grid com efeito hover (overlay azul)
+
+### Organização do CSS
+- [x] Classes semânticas (`.hero`, `.secao-titulo`, `.card`, `.btn-primario`…)
+- [x] Sem uso de `!important`
+- [x] Código comentado e dividido por página
+
+---
+
+## Bônus
+
+- [x] **Animações CSS criativas** (+0,5): fade-slide nas seções, pulse no badge, hover no logo, escalonamento de cards
+- [x] **Qualidade visual** (+0,5): design fiel às cores oficiais da escola, cards com hover suave, hero com gradiente
+
+---
+
+## Como Visualizar
+
+### Opção 1 — Direto no navegador
+1. Abra a pasta do projeto
+2. Dê duplo clique em `index.html`
+
+### Opção 2 — Live Server (recomendado)
+1. Abra o projeto no VS Code
+2. Instale a extensão **Live Server** (Ritwick Dey)
+3. Clique em **"Go Live"** no canto inferior direito
+4. Acesse `http://127.0.0.1:5500`
+
+### Testar responsividade
+1. Abra o site no Chrome
+2. Pressione `F12` → clique no ícone de dispositivo (`Ctrl+Shift+M`)
+3. Teste nos perfis: iPhone SE (mobile), iPad (tablet), padrão (desktop)
+
+---
+
+## Tecnologias Utilizadas
+
+- HTML5 semântico
+- CSS3 (Flexbox, Grid, Custom Properties, Media Queries, Animations)
+- JavaScript (menu hambúrguer)
+- Google Fonts (Fraunces, DM Sans)
+
+---
+
 ## Equipe
 
-- Levy Cálide – Diretor Pedagógico
-- Anabela França – Coordenadora Pedagógica
-- Felipe Silva – Professor de Tecnologia Educacional e Informática
-- Robson Cézar – Professor de Karatê e Educação Física
-- Maria Santos – Professora de Artes Visuais e Projetos Criativos
-- Rita Pereira – Professora de Educação Infantil e Anos Iniciais
-- Mariana Oliveira – Professora de Balé
-- Patrícia Mendes – Psicopedagoga
-- Ana Clara Silva – Secretária Escolar
+| Nome | Função |
+|------|--------|
+| Anabela França | Desenvolvimento front-end |
+| Levy Cálide | Desenvolvimento front-end |
 
 ---
 
-## Instituição
-
-**Escola Cidade**
-
-Uma escola de alto padrão inspirada na metodologia Montessori, comprometida com a formação integral, inclusão, autonomia e desenvolvimento das crianças do Berçário ao 5º Ano do Ensino Fundamental.
-
----
-
-## Licença
-
-Projeto acadêmico desenvolvido para fins educacionais.
+*Escola Cidade — Trabalho 2 — Desenvolvimento de Software — UFRB 2026*
